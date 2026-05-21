@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="อบอุ่น คาเฟ่ & เบเกอรี่ (Opun Cafe & Bakery) - ร้านกาแฟและขนมปังโฮมเมดสไตล์ญี่ปุ่น-มินิมอล อบสดใหม่จากเตาทุกวันด้วยวัตถุดิบนำเข้าเกรดพรีเมียมในบรรยากาศแสนสบาย">
+  <title>หน้าแรก | อบอุ่น คาเฟ่ & เบเกอรี่ - เบเกอรี่โฮมเมดแสนอร่อย</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       HEADER / NAVIGATION
+       ========================================================================== -->
+  <header id="mainHeader">
+    <div class="container nav-container">
+      <a href="index.html" class="logo-wrapper" id="homeLogoLink">
+        <div class="logo-icon" aria-hidden="true">🥐</div>
+        <div>
+          <span class="logo-text">อบอุ่น</span>
+          <span class="logo-tagline">CAFE & BAKERY</span>
+        </div>
+      </a>
+      
+      <button class="mobile-toggle" id="mobileMenuBtn" aria-label="เปิดเมนูนำทาง" aria-expanded="false">
+        ☰
+      </button>
+
+      <nav class="nav-menu" id="primaryNavigation" aria-label="เมนูหลัก">
+        <a href="index.html" class="nav-link active" id="navHome">หน้าแรก</a>
+        <a href="about.html" class="nav-link" id="navAbout">เกี่ยวกับเรา</a>
+        <a href="contact.html" class="nav-link" id="navContact">ติดต่อเรา</a>
+        <a href="contact.html#shopContactForm" class="btn btn-primary" id="navBookingBtn" style="padding: 8px 20px; font-size: 0.9rem;">สั่งจองโต๊ะ</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       HERO BANNER
+       ========================================================================== -->
+  <main>
+    <section class="hero" id="heroSection" aria-label="ยินดีต้อนรับสู่อบอุ่นคาเฟ่">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="section-subtitle">ความสุขสดใหม่ส่งตรงจากเตา</span>
+          <h1 class="hero-title">ยินดีต้อนรับสู่<br><span class="gradient-text">อบอุ่น คาเฟ่ & เบเกอรี่</span></h1>
+          <p class="hero-description">
+            เราตั้งใจรังสรรค์เบเกอรี่โฮมเมดและเครื่องดื่มสูตรพิเศษจากวัตถุดิบธรรมชาติเกรดพรีเมียม เพื่อมอบรสชาติที่แสนพิเศษและอบอวลไปด้วยความสุขในทุกๆ คำที่คุณได้สัมผัส
+          </p>
+          <div class="hero-buttons">
+            <a href="#signatureMenu" class="btn btn-primary" id="heroViewMenuBtn">ดูเมนูแนะนำ 🥐</a>
+            <a href="about.html" class="btn btn-secondary" id="heroReadStoryBtn">เรื่องราวของเรา</a>
+          </div>
+        </div>
+        
+        <div class="hero-visual">
+          <div class="hero-circle-bg" aria-hidden="true"></div>
+          <div class="hero-image-mockup">
+            <div class="hero-image-inner">
+              <div class="hero-icon-lg" aria-hidden="true">🧁</div>
+              <h3>อบสดใหม่ทุกเช้า</h3>
+              <p style="font-size: 0.85rem; opacity: 0.9;">กลิ่นหอมกรุ่นจากเตาอบที่พร้อมเสิร์ฟให้คุณทุกวัน</p>
+            </div>
+          </div>
+          <div class="hero-badge">
+            <div class="badge-icon" aria-hidden="true">⭐</div>
+            <div class="badge-text">
+              <h4>คะแนนรีวิว 4.9</h4>
+              <p>จากลูกค้ากว่า 500+ คน</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         HIGHLIGHT FEATURES
+         ========================================================================== */ -->
+    <section class="section-padding" id="featuresSection" style="background-color: var(--bg-primary);">
+      <div class="container">
+        <div class="text-center" style="max-width: 600px; margin: 0 auto 50px auto;">
+          <span class="section-subtitle">ทำไมต้องเป็นเรา</span>
+          <h2 class="section-title" style="font-size: 2.2rem; margin-bottom: 20px;">ความใส่ใจในรายละเอียด</h2>
+          <p style="color: var(--text-muted);">เราเชื่อว่าเบเกอรี่ที่ดีไม่ได้มีแค่รสชาติที่อร่อย แต่คือความใส่ใจและความรักที่ส่งต่อถึงคนทาน</p>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px;">
+          <div class="glass-effect" style="padding: 40px 30px; border-radius: var(--radius-lg); text-align: center; border: 1px solid var(--border-color);">
+            <div style="font-size: 3rem; margin-bottom: 20px; color: var(--primary-accent);" aria-hidden="true">🌾</div>
+            <h3 style="font-size: 1.25rem; margin-bottom: 15px; color: var(--secondary-accent);">วัตถุดิบชั้นเลิศ</h3>
+            <p style="font-size: 0.9rem; color: var(--text-muted); line-height: 1.6;">เราคัดสรรเฉพาะเนยแท้จากฝรั่งเศส แป้งออร์แกนิกที่ไม่ขัดสี และนมสดแท้จากฟาร์มท้องถิ่นเท่านั้น</p>
+          </div>
+
+          <div class="glass-effect" style="padding: 40px 30px; border-radius: var(--radius-lg); text-align: center; border: 1px solid var(--border-color);">
+            <div style="font-size: 3rem; margin-bottom: 20px; color: var(--primary-accent);" aria-hidden="true">🔥</div>
+            <h3 style="font-size: 1.25rem; margin-bottom: 15px; color: var(--secondary-accent);">อบใหม่จากเตาทุกวัน</h3>
+            <p style="font-size: 0.9rem; color: var(--text-muted); line-height: 1.6;">ไม่มีขนมค้างคืน ทุกเมนูปรุงสุกและอบใหม่ในทุกเช้าเพื่อความสดกรอบและกลิ่นหอมที่เป็นเอกลักษณ์</p>
+          </div>
+
+          <div class="glass-effect" style="padding: 40px 30px; border-radius: var(--radius-lg); text-align: center; border: 1px solid var(--border-color);">
+            <div style="font-size: 3rem; margin-bottom: 20px; color: var(--primary-accent);" aria-hidden="true">❤️</div>
+            <h3 style="font-size: 1.25rem; margin-bottom: 15px; color: var(--secondary-accent);">สูตรลับเฉพาะตัว</h3>
+            <p style="font-size: 0.9rem; color: var(--text-muted); line-height: 1.6;">รสชาติกลมกล่อม หวานน้อยแต่เข้มข้น ตอบโจทย์คนรักสุขภาพที่อยากทานของอร่อยอย่างไร้กังวล</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SIGNATURE MENU GRID
+         ========================================================================== -->
+    <section class="section-padding" id="signatureMenu" style="background-color: var(--bg-secondary);">
+      <div class="container">
+        <div class="text-center">
+          <span class="section-subtitle">ความอร่อยแนะนำ</span>
+          <h2 class="section-title">เมนูซิกเนเจอร์ห้ามพลาด</h2>
+        </div>
+
+        <div class="featured-grid">
+          <!-- Card 1 -->
+          <article class="product-card glass-effect" id="productCroissant">
+            <div>
+              <div class="product-visual">
+                <span class="product-tag">ขายดีที่สุด 🔥</span>
+                🥐
+              </div>
+              <div class="product-info">
+                <h3>ครัวซองต์เนยสดฝรั่งเศส</h3>
+                <p class="product-desc">ครัวซองต์แป้งบางกรอบนอก นุ่มชุ่มฉ่ำเนยแท้ระดับพรีเมียมจากแคว้นนอร์มังดี อบสดใหม่สีเหลืองทองหอมกรุ่น</p>
+              </div>
+            </div>
+            <div class="product-footer">
+              <div class="product-price">85 <span>บาท</span></div>
+              <a href="contact.html" class="btn-icon" aria-label="สั่งซื้อครัวซองต์เนยสดฝรั่งเศส">➜</a>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="product-card glass-effect" id="productMatcha">
+            <div>
+              <div class="product-visual">
+                <span class="product-tag" style="background-color: #5C715E;">สูตรออร์แกนิก 🍵</span>
+                🍵
+              </div>
+              <div class="product-info">
+                <h3>พรีเมียม มัทฉะ ลาเต้</h3>
+                <p class="product-desc">ชาเขียวมัทฉะเกรดพิธีการนำเข้าจากเมืองอุจิ ประเทศญี่ปุ่น ชงอย่างพิถีพิถันคู่กับนมสดออร์แกนิกหอมละมุนลิ้น</p>
+              </div>
+            </div>
+            <div class="product-footer">
+              <div class="product-price">95 <span>บาท</span></div>
+              <a href="contact.html" class="btn-icon" aria-label="สั่งซื้อพรีเมียม มัทฉะ ลาเต้">➜</a>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="product-card glass-effect" id="productTart">
+            <div>
+              <div class="product-visual">
+                <span class="product-tag" style="background-color: #B25068;">ผลไม้สด 🍓</span>
+                🍓
+              </div>
+              <div class="product-info">
+                <h3>สตรอว์เบอร์รีชีสทาร์ต</h3>
+                <p class="product-desc">แป้งทาร์ตกรุบกรอบรสเนยสด รองด้วยครีมชีสมาสคาร์โปนเนื้อเนียนนุ่ม ท็อปด้วยสตรอว์เบอร์รีสดลูกโตหวานฉ่ำ</p>
+              </div>
+            </div>
+            <div class="product-footer">
+              <div class="product-price">120 <span>บาท</span></div>
+              <a href="contact.html" class="btn-icon" aria-label="สั่งซื้อสตรอว์เบอร์รีชีสทาร์ต">➜</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="text-center" style="margin-top: 50px;">
+          <a href="contact.html" class="btn btn-secondary" id="signatureViewAllBtn">ติดต่อสั่งซื้อหรือสอบถามเมนูอื่นๆ</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         PROMOTION & HOURS BANNER
+         ========================================================================== -->
+    <section class="section-padding promo-banner" id="promoSection">
+      <div class="container banner-grid">
+        <div class="banner-content">
+          <span class="section-subtitle">สิทธิพิเศษช่วงเปิดร้าน</span>
+          <h2>แวะมาสัมผัสความสุขด้วยตัวเอง</h2>
+          <p>
+            อบอุ่น คาเฟ่ ยินดีต้อนรับทุกท่านด้วยบรรยากาศสบายๆ เหมาะสำหรับการนั่งทำงาน อ่านหนังสือ หรือพบปะพูดคุยในวันหยุดสบายๆ พร้อมรับส่วนลดพิเศษลดทันที 10% เมื่อแชะ & แชร์ภาพร้านที่จุดเช็คอิน!
+          </p>
+          <div class="banner-schedule">
+            <div class="schedule-item">
+              <div class="schedule-title">วันอังคาร - วันศุกร์</div>
+              <div class="schedule-time">07:30 - 17:00 น.</div>
+            </div>
+            <div class="schedule-item">
+              <div class="schedule-title">วันเสาร์ - วันอาทิตย์</div>
+              <div class="schedule-time">08:30 - 18:00 น.</div>
+            </div>
+          </div>
+          <a href="contact.html" class="btn btn-primary" id="bannerContactBtn">ดูแผนที่และการเดินทาง 📍</a>
+        </div>
+
+        <div class="banner-visual" id="promoSpecialsBox">
+          <div class="banner-badge-box">
+            <h4>☕ เช้าวันธรรมดาแสนพิเศษ</h4>
+            <p>ซื้อกาแฟแก้วโปรดพร้อมครัวซองต์ ลดทันที 20 บาท ก่อนเวลา 09:30 น.</p>
+          </div>
+          <div class="banner-badge-box" style="border-left-color: var(--primary-accent); margin-bottom: 0;">
+            <h4>🍰 ของหวานยามบ่ายรสเลิศ</h4>
+            <p>จับคู่ชาร้อนเกรดพรีเมียมกับชีสทาร์ตผลไม้สดในราคาพิเศษเพียง 180 บาท</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         TESTIMONIALS (REVIEWS)
+         ========================================================================== -->
+    <section class="section-padding testimonials" id="reviewsSection" style="background-color: var(--bg-primary);">
+      <div class="container">
+        <div class="text-center">
+          <span class="section-subtitle">ความประทับใจ</span>
+          <h2 class="section-title">สิ่งที่ลูกค้าพูดถึงเรา</h2>
+        </div>
+
+        <div class="reviews-container" id="testimonialsSlider">
+          <!-- Review 1 -->
+          <blockquote class="review-card active" id="review1">
+            <div class="review-stars" aria-label="5 ดาว">⭐⭐⭐⭐⭐</div>
+            <p class="review-quote">ร้านน่ารักมากสไตล์มินิมอลอบอุ่นสมชื่อ ครัวซองต์เนยสดอร่อยมากกก กรอบนอกนุ่มใน หอมฟุ้งไปทั้งร้าน กาแฟก็รสชาติดีไม่หวานเกินไป แนะนำให้มาลองค่ะ!</p>
+            <cite class="review-author">คุณ ณิชาภัทร อรุณสวัสดิ์</cite>
+            <div class="review-author-title">ลูกค้าประจำ (Local Guide)</div>
+          </blockquote>
+
+          <!-- Review 2 -->
+          <blockquote class="review-card" id="review2">
+            <div class="review-stars" aria-label="5 ดาว">⭐⭐⭐⭐⭐</div>
+            <p class="review-quote">ชาเขียวมัทฉะเข้มข้นถึงใจมาก เหมือนได้ดื่มที่ญี่ปุ่นจริงๆ ขนมในร้านเป็นแบบหวานน้อยกำลังดี เหมาะกับคนที่รักสุขภาพแต่ก็ยังอยากกินขนม แนะนำเลยครับ</p>
+            <cite class="review-author">คุณ ธนกร วัฒนพงษ์</cite>
+            <div class="review-author-title">ลูกค้าทั่วไป</div>
+          </blockquote>
+
+          <!-- Review 3 -->
+          <blockquote class="review-card" id="review3">
+            <div class="review-stars" aria-label="5 ดาว">⭐⭐⭐⭐⭐</div>
+            <p class="review-quote">การจองโต๊ะและสั่งซื้อล่วงหน้าสะดวกมากๆ พี่เจ้าหน้าที่ใส่ใจบริการเป็นอย่างดี ขนมเค้กสตอเบอร์รี่ทาร์ตผลไม้สดสดใหม่มาก ผลไม้ใหญ่หวานฉ่ำไม่มีที่ติเลยครับ</p>
+            <cite class="review-author">คุณ ภัทรพล เจริญกิจ</cite>
+            <div class="review-author-title">ลูกค้าประจำ</div>
+          </blockquote>
+        </div>
+
+        <div class="slider-controls">
+          <button class="slider-btn prev" id="sliderPrevBtn" aria-label="ความเห็นก่อนหน้า">❮</button>
+          <button class="slider-btn next" id="sliderNextBtn" aria-label="ความเห็นถัดไป">❯</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================================================
+       FOOTER
+       ========================================================================== -->
+  <footer id="mainFooter">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <h3>🥐 อบอุ่น คาเฟ่</h3>
+        <p>เราคัดสรรวัตถุดิบธรรมชาติเกรดพรีเมียมมาสร้างสรรค์ขนมและเครื่องดื่มโฮมเมด เพื่อมอบความสุขแสนอบอุ่นในทุกคำที่คุณสัมผัส</p>
+        <p style="font-size: 0.8rem; opacity: 0.7;">© 2026 Opun Cafe & Bakery. สงวนลิขสิทธิ์ทั้งหมด.</p>
+      </div>
+
+      <div>
+        <h4 class="footer-links-title">แผนผังเว็บไซต์</h4>
+        <ul class="footer-links" id="footerNavMenu">
+          <li><a href="index.html">หน้าแรก</a></li>
+          <li><a href="about.html">เกี่ยวกับเรา</a></li>
+          <li><a href="contact.html">ติดต่อเรา / จองโต๊ะ</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer-links-title">ติดต่อเรา</h4>
+        <ul class="footer-contact-list">
+          <li><span class="footer-contact-icon" aria-hidden="true">📍</span> ซอยอารีย์ 4, พญาไท, กรุงเทพฯ</li>
+          <li><span class="footer-contact-icon" aria-hidden="true">📞</span> 089-123-4567</li>
+          <li><span class="footer-contact-icon" aria-hidden="true">✉️</span> hello@opuncafe.com</li>
+          <li><span class="footer-contact-icon" aria-hidden="true">🕒</span> ปิดทุกวันจันทร์</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <div>ออกแบบและพัฒนาอย่างประณีตด้วย ❤️ สำหรับ อบอุ่น คาเฟ่</div>
+      <div class="footer-bottom-links">
+        <a href="contact.html" id="footerPrivacyLink">นโยบายความเป็นส่วนตัว</a>
+        <a href="contact.html" id="footerTermsLink">ข้อกำหนดการใช้งาน</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
